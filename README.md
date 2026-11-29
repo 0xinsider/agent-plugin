@@ -44,8 +44,8 @@ the canonical paths and tools (`/large-trades`, `/suspicious-trades`,
 deprecated aliases, which stop working on 2027-02-01. A wallet's P&L is
 `pnl.in_scope.realized_pnl`, because `pnl.realized` has not been sent since
 2026-10-27. The large-trade score is `review_score`, `{address}` accepts
-usernames, exports start with a POST, rate limits are per plan (100 a minute
-on Pro, 200 on Max), polymarket.com links carry `via=0xinsider` then
+usernames, exports start with a POST, rate limits are per plan (the
+`0xinsider-api-access` skill lists them), polymarket.com links carry `via=0xinsider` then
 `r=0xinsidercom`, and `mcp.json` now validates against the Agent Plugins 1.0.0
 MCP schema and points at the canonical endpoint
 `https://api.0xinsider.com/api/v1/mcp`.
@@ -134,7 +134,7 @@ curl -s -X POST https://api.0xinsider.com/api/v1/agents/register \
 - Python SDK: <https://github.com/0xinsider/0xinsider-python>
 - Go SDK: <https://github.com/0xinsider/0xinsider-go>
 - Node.js and TypeScript SDK: <https://github.com/0xinsider/0xinsider-node>
-- Rust SDK (git dependency; crates.io release pending): <https://github.com/0xinsider/0xinsider-rust>
+- Rust SDK (`cargo add oxinsider`, on crates.io): <https://github.com/0xinsider/0xinsider-rust>
 - CLI and MCP package: <https://www.npmjs.com/package/@0xinsider/mcp>
 
 ## License

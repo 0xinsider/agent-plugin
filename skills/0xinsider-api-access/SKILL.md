@@ -205,7 +205,7 @@ when absent. Missing selected facts exclude rows rather than widening results.
 | Plan | Requests per minute | Batch item units per minute | Included requests per UTC month |
 | --- | --- | --- | --- |
 | Pro | 100 | 2,500 | 500,000 |
-| Max | 200 | 5,000 | 2,000,000 |
+| Max | 400 | 10,000 | 2,000,000 |
 
 Limits are per API-key user. Batch reads accept 25 items per call and cost one
 item unit per item, so a batch is never the more expensive choice.

@@ -39,10 +39,9 @@ There is no build step and no runtime here. Everything is Markdown and JSON.
 - **Prefer the official SDKs** over a hand-rolled HTTP client: `0xinsider` on
   PyPI (import `oxinsider`), `github.com/0xinsider/0xinsider-go`,
   `@0xinsider/sdk` for Node.js and TypeScript
-  (github.com/0xinsider/0xinsider-node), the Rust crate `oxinsider` as a git
-  dependency (`cargo add oxinsider --git
-  https://github.com/0xinsider/0xinsider-rust`; the crates.io release is
-  pending), and `@0xinsider/mcp` on npm for the CLI and MCP server.
+  (github.com/0xinsider/0xinsider-node), the Rust crate `oxinsider` on
+  crates.io (`cargo add oxinsider`), and `@0xinsider/mcp` on npm for the CLI
+  and MCP server.
 - **Call the canonical paths.** `/whale-trades`, `/insider-radar`,
   `/market/{condition_id}/intel`, `/markets/intel/batch`,
   `/markets/smart-money-flows` and `/platforms` are deprecated aliases of
@@ -57,7 +56,7 @@ There is no build step and no runtime here. Everything is Markdown and JSON.
 - **Branch on `error.code`, never on the message.** Errors are typed JSON with
   a stable code and an `error.reason` that separates causes sharing a status.
 - **Honor the rate-limit headers.** Per API-key user: 100 requests per minute
-  on Pro, 200 on Max. Read the headers; do not count requests client side.
+  on Pro, 400 on Max. Read the headers; do not count requests client side.
   Honor `Retry-After` on every retryable error.
 - **Send `Idempotency-Key` on writes.** Every retry of a POST needs the same
   key, or a timeout becomes a duplicate.
